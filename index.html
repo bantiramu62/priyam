@@ -7,7 +7,180 @@
 
 <style>
 
-  
+.footer{
+    background:#ffffff;
+    color:#000000;
+    padding:60px 80px 20px;
+    font-family:'Segoe UI', sans-serif;
+    border-top:1px solid #e5e5e5;
+}
+
+.footer-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:40px;
+}
+
+.footer-logo{
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.footer-about{
+    color:#444;
+    line-height:1.6;
+    font-size:14px;
+}
+
+.footer-col h3{
+    margin-bottom:15px;
+    font-size:18px;
+}
+
+.footer-col ul{
+    list-style:none;
+    padding:0;
+}
+
+.footer-col ul li{
+    margin-bottom:10px;
+}
+
+.footer-col ul li a{
+    text-decoration:none;
+    color:#333;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.footer-col ul li a:hover{
+    color:#000;
+    padding-left:5px;
+}
+
+.footer-col p{
+    font-size:14px;
+    color:#444;
+    margin-bottom:8px;
+}
+
+.social-icons{
+    margin-top:15px;
+}
+
+.social-icons a{
+    display:inline-block;
+    margin-right:12px;
+    font-size:14px;
+    color:#333;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.social-icons a:hover{
+    color:#000;
+    text-decoration:underline;
+}
+
+.footer-bottom{
+    text-align:center;
+    margin-top:40px;
+    padding-top:20px;
+    border-top:1px solid #e5e5e5;
+    font-size:13px;
+    color:#555;
+}
+/* ===== SECTION 5 ===== */
+.section5{
+    padding:60px 80px;
+}
+
+.section5 h1{
+    font-size:20px;
+    font-weight:700;
+    margin-bottom:40px;
+}
+
+/* Cards Row */
+.section5-cards{
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+}
+
+/* Individual Card */
+.section5-card{
+    width:19%;   /* 5 cards in one row */
+    text-align:center;
+}
+
+.section5-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s ease;
+}
+
+.section5-card img:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+.section5-card h3{
+    margin-top:18px;
+    font-size:15px;
+    font-weight:600;
+}
+
+  /* ===== SECTION 4 ===== */
+.section4{
+    padding:1px 20px;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.section4 h1{
+    font-size:20px;
+    font-weight:700;
+    margin-bottom:40px;
+}
+
+/* Card Row */
+.section4-cards{
+    display:flex;
+    justify-content:space-between;
+    gap:25px;
+}
+
+/* Individual Card */
+.section4-card{
+    width:16%;   /* 6 cards in one row */
+    text-align:center;
+}
+
+.section4-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s ease;
+}
+
+.section4-card img:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+.section4-card h3{
+    margin-top:18px;
+    font-size:15px;
+    font-weight:600;
+}
+
 
 .womensday-section {
   padding: 60px 5%;
@@ -21,11 +194,12 @@
 
 /* LEFT SIDE */
 .left-content {
-  flex: 1;
+  flex: 0.6;
 }
 
 .big-image {
   width: 100%;
+  height: 80%;
   border-radius: 20px;
   display: block;
 }
@@ -161,6 +335,8 @@
 /* ===============================
    PROMO SECTION BORDER LINES
 ================================ */
+
+
 
 .promo-section{
     position:relative;
@@ -683,7 +859,7 @@ nav ul li a:hover{
 
     <!-- LEFT SIDE -->
     <div class="left-content">
-      <img src="sec3/women.webp" alt="Women's Day" class="big-image">
+      <img src="sec3/womenn.webp" alt="Women's Day" class="big-image">
 
      
     </div>
@@ -735,11 +911,147 @@ nav ul li a:hover{
 
   </div>
 </section>
+
+
+
+<section class="section4">
+    <h1>Pick Their Fav Flowers</h1>
+
+    <div class="section4-cards">
+
+        <div class="section4-card">
+            <img src="sec4/roses.png" alt="Roses">
+            <h3>Roses</h3>
+        </div>
+
+        <div class="section4-card">
+            <img src="sec4/carnations.png" alt="Carnations">
+            <h3>Carnations</h3>
+        </div>
+
+        <div class="section4-card">
+            <img src="sec4/orchids.png" alt="Orchids">
+            <h3>Orchids</h3>
+        </div>
+
+        <div class="section4-card">
+            <img src="sec4/sunflowers.png" alt="Sunflowers">
+            <h3>Sunflowers</h3>
+        </div>
+
+        <div class="section4-card">
+            <img src="sec4/gerberas.png" alt="Gerberas">
+            <h3>Gerberas</h3>
+        </div>
+
+        <div class="section4-card">
+            <img src="sec4/luxe.jpg" alt="Luxe">
+            <h3>Luxe</h3>
+        </div>
+
+    </div>
+</section>
+
+<section class="section5">
+    <h1>Plants For Every Vibe</h1>
+
+    <div class="section5-cards">
+
+        <div class="section5-card">
+            <img src="sec5/new.webp" alt="New Arrivals">
+            <h3>New Arrivals</h3>
+        </div>
+
+        <div class="section5-card">
+            <img src="sec5/indoor.webp" alt="Indoor Plants">
+            <h3>Indoor Plants</h3>
+        </div>
+
+        <div class="section5-card">
+            <img src="sec5/money.webp" alt="Money Plants">
+            <h3>Money Plants</h3>
+        </div>
+
+        <div class="section5-card">
+            <img src="sec5/lucky.webp" alt="Lucky Bamboo">
+            <h3>Lucky Bamboo</h3>
+        </div>
+
+        <div class="section5-card">
+            <img src="sec5/peace.jpg" alt="Peace Lily">
+            <h3>Peace Lily</h3>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ===== FOOTER START ===== -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- Brand -->
+        <div class="footer-col">
+            <h2 class="footer-logo">Priyam</h2>
+            <p class="footer-about">
+                Priyam is a premium gifting platfirm designed to spread 
+                happiness with curated flowers, gifts and special offerings 
+                for every occasion.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Flowers</a></li>
+                <li><a href="#">Plants</a></li>
+                <li><a href="#">Offers</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Categories -->
+        <div class="footer-col">
+            <h3>Categories</h3>
+            <ul>
+                <li><a href="#">Roses</a></li>
+                <li><a href="#">Luxury Bouquets</a></li>
+                <li><a href="#">Indoor Plants</a></li>
+                <li><a href="#">Money Plants</a></li>
+                <li><a href="#">Festive Gifts</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+            <h3>Contact</h3>
+            <p>Email: support@priyam.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Location: India</p>
+
+            <div class="social-icons">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Priyam. All Rights Reserved.
+    </div>
+</footer>
 <!-- ===============================
      JAVASCRIPT
 ================================ -->
 
 <script>
+
+    
 
 /* ===============================
    CONFETTI GENERATOR
